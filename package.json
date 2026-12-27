@@ -20,7 +20,7 @@
   },
   "homepage": "https://github.com/okitan/grid-for-sheet#readme",
   "devDependencies": {
-    "prettier": "3.10.1",
+    "prettier": "3.10.3",
     "typescript": "7.0.2",
     "vitest": "4.1.12"
   },
